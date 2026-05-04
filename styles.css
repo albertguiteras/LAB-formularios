@@ -1,0 +1,89 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0 auto;
+  padding: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+
+  gap: 10px;
+  width: 500px;
+
+  padding: 20px;
+  background-color: rgb(113, 169, 243);
+  border-radius: 5px;
+}
+
+.titulo {
+  text-align: center;
+  font-family: Georgia, Times, "Times New Roman", serif;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+label {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  min-height: 35px;
+  padding: 8px;
+
+  border: none;
+  background-color: rgb(151, 151, 151);
+  border-radius: 5px;
+}
+
+input::placeholder {
+  color: black;
+}
+
+textarea::placeholder {
+  color: black;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+textarea {
+  resize: none;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+
+  align-self: center;
+  width: 60%;
+  height: 40px;
+  cursor: pointer;
+  margin-top: 10px;
+
+  background-color: aquamarine;
+  border: none;
+  border-radius: 15px;
+}
+
+button:hover {
+  scale: 1.05;
+  transition: 0.5s;
+}
