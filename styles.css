@@ -57,6 +57,16 @@ textarea::placeholder {
   color: black;
 }
 
+/* input[type="number"],
+input[type="date"] {
+  appearance: textfield;
+}
+
+input[type="number"] {
+  -webkit-appearance: none;
+  appearance: none;
+} */
+
 input:focus,
 textarea:focus {
   outline: none;
